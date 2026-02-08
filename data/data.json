@@ -1,0 +1,156 @@
+{
+  "success": true,
+  "data": {
+    "id": "6980dcf9491503a3072442d0",
+    "websiteId": "6980dcf9491503a3072442d1",
+    "expiresAt": "2026-02-17T17:20:44.267Z",
+    "config": {
+      "enableLockAndChat": true,
+      "enablePasscode": true,
+      "enableLetter": true,
+      "enableWebsiteInfo": true,
+      "websiteTitle": "DỊCH VỤ LẬP TRÌNH SANG DEV",
+      "appTitle": "sang dev",
+      "appIcon": "https://pub-55ae22ef68df430393b12b20b4b9bb5c.r2.dev/uploads/valentine1-appIcon-20260202-172047-otckr9.jpg",
+      "bgMusic": "musics/TikDown.com_TikTok_Media_002_0cd969f844c13cbc6550f5b9d6a93b90.mp3",
+      "passcode": "1401",
+      "passcodeTitle": "Nhập mật mã tình yêu",
+      "passcodeSubtitle": "mật khẩu là ngày sinh tháng sinh chồng",
+      "phoneBackground": "https://sf-static.upanhlaylink.com/img/image_20260208cb68f88646b288d96ffff37f7cb5655f.jpg",
+      "selectedTemplateKey": "love",
+      "recipientName": "Sweetie💕",
+      "avatar": "https://sf-static.upanhlaylink.com/img/image_2026020843144b30c75858abe173f9cb64f91cd4.jpg",
+      "messages": [
+        {
+          "id": 1,
+          "side": "left",
+          "text": "hello em iu",
+          "delay": 0
+        },
+        {
+          "id": 2,
+          "side": "left",
+          "text": "sắp tới valentine's day òi áa",
+          "delay": 1150
+        },
+        {
+          "id": 3,
+          "side": "left",
+          "text": "chúc em luôn khỏe mạnh và xinh đẹp",
+          "delay": 2850
+        },
+        {
+          "id": 4,
+          "side": "left",
+          "text": "anh đã ra quyết định áp dụng biện pháp",
+          "delay": 1000
+        },
+        {
+          "id": 5,
+          "side": "left",
+          "text": "ngăn chặn với mọi loại bệnh tật và mệt mỏi muốn tiếp cận em",
+          "delay": 2050
+        },
+        {
+          "id": 6,
+          "side": "left",
+          "text": "món quàa nhỏ anh muốn tặng em nòooo.!",
+          "delay": 2050
+        }
+      ],
+      "heart": {
+        "mode": "days",
+        "valentineMessageLine1": "",
+        "valentineMessageLine2": "",
+        "loveStartDate": "2025-12-23",
+        "loveDaysLabel": "bên nhau",
+        "loveNameLeft": "Trọng Phúc ",
+        "loveNameRight": "Kim Thoaa",
+        "heartSideImageLeft": "https://sf-static.upanhlaylink.com/img/image_2026020843144b30c75858abe173f9cb64f91cd4.jpg",
+        "heartSideImageRight": "https://sf-static.upanhlaylink.com/img/image_20260208d70d0dc329180f3416aa0fd4852639da.jpg",
+        "mobileHeartOffsetY": 0.7
+      },
+      "letter": {
+        "type": "cupid",
+        "text": "Chúc mừng ngày valentine\nanh có đôi điều nhắn nhủ tới em\nHy vọng nhiều năm sau nữa, anh và em vẫn cùng nhau nắm tay đi qua tất cả thăng trầm của cuộc sống.\nCảm ơn vì chúng ta đã gặp được nhau.\nVì yêu mà đến, vì thương mà ở lại, vì hiểu nhau mà nhường nhịn nhau đến hiện tại.\nChúc anh và em sẽ luôn vui vẻ và hạnh phúc, mãi bên nhau như vậy nhé",
+        "signatureText": "mãi iu em"
+      },
+      "enableSphereFlyingImages": true,
+      "sphereImages": [
+        "https://sf-static.upanhlaylink.com/img/image_20260208ed1536b05babbffbe45ce5884c8933ea.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20260208ed1536b05babbffbe45ce5884c8933ea.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20260208246c4a40ff9daf7f8cc0edd78c3ab68d.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_2026020858c0a5f8e2c57d5c6de042252004fd7d.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_202602086ebfe9dcaf79b9f6fcacee9f10fe4b67.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20260208d70d0dc329180f3416aa0fd4852639da.jpg",
+        "https://sf-static.upanhlaylink.com/img/image_20260208cb68f88646b288d96ffff37f7cb5655f.jpg"
+      ],
+      "expirationOption": "15days",
+      "expiresAt": "2026-02-17T17:20:44.267Z",
+      "lockBackgroundDefaults": {
+        "default1": "assets/images/backgrounds/backgroudmobile1.png",
+        "default2": "assets/images/backgrounds/bakcgroudmobile2.png"
+      },
+      "templates": [
+        {
+          "key": "default",
+          "name": "Mặc định",
+          "theme": {
+            "iconColor": "#FFFFFF",
+            "bgImage": "",
+            "bubbleLeftBg": "#3A3B3C",
+            "bubbleLeftText": "#E4E6EB",
+            "bubbleRightBg": "#0084FF",
+            "bubbleRightText": "#FFFFFF",
+            "inputBg": "#3A3B3C",
+            "sendActiveColor": "#0084FF",
+            "headerBg": "rgba(23, 23, 23, 0.92)",
+            "inputContainerBg": "linear-gradient(to top, #0a0a0a, rgba(23, 23, 23, 0.92))",
+            "likeIcon": "👍"
+          }
+        },
+        {
+          "key": "love",
+          "name": "Tình yêu",
+          "theme": {
+            "iconColor": "#FF3B7B",
+            "bgImage": "assets/images/chat/hinhnentinhyeu.jpg",
+            "bubbleLeftBg": "#FFFFFF",
+            "bubbleLeftText": "#1a1a1a",
+            "bubbleRightBg": "#FF3B7B",
+            "bubbleRightText": "#FFFFFF",
+            "inputBg": "#4a1f3a",
+            "sendActiveColor": "#FF3B7B",
+            "headerBg": "rgba(255, 182, 193, 0.85)",
+            "inputContainerBg": "linear-gradient(to top, #ffe4ec, rgba(255, 182, 193, 0.9))",
+            "likeIcon": "💕",
+            "sendIdleIcon": "💕"
+          }
+        },
+        {
+          "key": "rainbow",
+          "name": "Cầu vồng",
+          "theme": {
+            "iconColor": "#FFD54F",
+            "bgImage": "assets/images/backgrounds/rainbowwallpaper.png",
+            "bubbleLeftBg": "#563B7C",
+            "bubbleLeftText": "#EDE9FE",
+            "bubbleRightBg": "#FF9E2C",
+            "bubbleRightText": "#1F2937",
+            "inputBg": "#374151",
+            "sendActiveColor": "#FF9E2C",
+            "headerBg": "rgba(55, 35, 65, 0.9)",
+            "inputContainerBg": "linear-gradient(to top, #1f1725, rgba(55, 35, 65, 0.9))",
+            "likeIcon": "👍"
+          }
+        }
+      ],
+      "messageDelayMsPerChar": 50,
+      "messageDelayMinMs": 1000,
+      "messageDelayMaxMs": 3000,
+      "heartDelayBeforeFlyoutMs": 5000,
+      "flyOutSpreadDurationMs": 5000,
+      "holdDurationMs": 2500
+    }
+  }
+}
